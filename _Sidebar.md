@@ -1,1 +1,5 @@
  - [Home](home)
+ - [Components](components)
+   - [BlockComponent](block_component)
+   - [ContainerComponent](container_component)
+   - [InlineComponent](inline_component)
